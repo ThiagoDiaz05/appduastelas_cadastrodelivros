@@ -7,28 +7,30 @@
     android:layout_height="match_parent"
     android:background="#6D6767"
     android:padding="16dp"
-    tools:context=".view.ProdutoActivity">
+    tools:context=".view.LivroActivity">
 
     <TextView
-        android:id="@+id/txv_preco_produto"
+        android:id="@+id/txv_autor_livro"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="4dp"
-        android:layout_marginTop="28dp"
-        android:text="Preço do Produto:"
+        android:layout_marginTop="40dp"
+        android:text="autor do livro:"
         android:textSize="18sp"
-        app:layout_constraintStart_toStartOf="@+id/txv_nome_produto"
-        app:layout_constraintTop_toBottomOf="@+id/txv_nome_produto" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txv_titulo_livro" />
 
     <TextView
-        android:id="@+id/txv_nome_produto"
+        android:id="@+id/txv_titulo_livro"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="104dp"
-        android:layout_marginTop="144dp"
-        android:text="Nome do Produto:"
+        android:layout_marginTop="204dp"
+        android:text="titulo do livro:"
         android:textSize="18sp"
         android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
